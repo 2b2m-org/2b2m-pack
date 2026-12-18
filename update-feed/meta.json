@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "requiresMpuc": 15,
-  "latestVersion": "1.8.1",
+  "latestVersion": "1.9.0",
   "server": {
     "address": "2b2m.org",
     "minecraftVersion": "1.21.1",
-    "motd": "2b2m 1.8.1 - AE2 extensions"
+    "motd": "2b2m 1.9.0 - Fresh world"
   },
   "versions": [
     {
@@ -155,6 +155,16 @@
       "promotions": {
         "downloads": {
           "curseforge": "https://www.curseforge.com/minecraft/modpacks/org-2b2m/files"
+        }
+      }
+    },
+    {
+      "id": "1.9.0",
+      "updateType": "minor",
+      "releasedAt": 1797604114967,
+      "promotions": {
+        "downloads": {
+          "generic": "https://2b2m.org/pack/"
         }
       }
     }

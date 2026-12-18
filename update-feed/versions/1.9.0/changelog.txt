@@ -1,0 +1,1 @@
+2b2m 1.9.0 starts a fresh world and updates 47 mods. Install the full pack from https://2b2m.org/pack/ before joining. Minecraft 1.21.1 and NeoForge 21.1.265 stay the same. No extra client mods are required. Browse the previous world at https://2b2m.org/world/.
