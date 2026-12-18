@@ -121,6 +121,10 @@ disabled_generic_methods = []
 	#   receive in one websocket packet.
 	# - "use_proxy" (optional): Enable use of the HTTP/SOCKS proxy if it is configured.
 	[[http.rules]]
+		host = "::fffe:0:0/95"
+		action = "deny"
+
+	[[http.rules]]
 		#The magic "$private" host matches all private address ranges, such as localhost and 192.168.0.0/16.
 		#This rule prevents computers accessing internal services, and is strongly recommended.
 		host = "$private"
